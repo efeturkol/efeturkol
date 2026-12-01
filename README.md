@@ -2,8 +2,6 @@
 
 <img width="100%" src="./assets/header.svg" alt="Mahmut Efe Türkol — Backend Developer | AI & LLM Integration" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=8E1B2E&center=true&vCenter=true&width=820&lines=Scalable+Backends+%26+REST+APIs;AI+%26+LLM+Integration+%7C+RAG+Pipelines;NLP+Systems+%26+Fullstack+Web+Apps;Computer+Engineering+%40+Marmara+University" alt="Typing animation" />
-
 &nbsp;
 
 [![Website](https://img.shields.io/badge/Portfolio-8e1b2e?style=for-the-badge&logo=googlechrome&logoColor=f6e2dd&labelColor=3b0d14)](https://mahmutefeturkol.com)
