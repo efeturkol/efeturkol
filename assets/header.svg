@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none" role="img" aria-label="Mahmut Efe Türkol — Backend Developer | AI &amp; LLM Integration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b0d14"/>
+      <stop offset="0.55" stop-color="#8e1b2e"/>
+      <stop offset="1" stop-color="#c43b4e"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1200" height="260" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <!-- sitedeki kurdele motifi, soluk -->
+    <g stroke="#f6e2dd" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.10">
+      <path d="M60 300 C 10 170, 230 200, 205 110 C 185 35, 55 55, 80 120 C 105 185, 250 150, 250 10"/>
+      <path d="M1140 -40 C 1190 90, 970 60, 995 150 C 1015 225, 1145 205, 1120 140 C 1095 75, 950 110, 950 250"/>
+    </g>
+    <!-- alt dalga -->
+    <path opacity="0.14" fill="#f6e2dd" d="M0 214 C 160 180, 320 250, 500 224 C 700 196, 860 250, 1060 220 C 1130 210, 1170 214, 1200 206 L1200 260 L0 260 Z">
+      <animate attributeName="d" dur="8s" repeatCount="indefinite"
+        values="M0 214 C 160 180, 320 250, 500 224 C 700 196, 860 250, 1060 220 C 1130 210, 1170 214, 1200 206 L1200 260 L0 260 Z;
+                M0 220 C 180 250, 330 182, 520 214 C 700 244, 880 184, 1060 214 C 1130 224, 1170 206, 1200 214 L1200 260 L0 260 Z;
+                M0 214 C 160 180, 320 250, 500 224 C 700 196, 860 250, 1060 220 C 1130 210, 1170 214, 1200 206 L1200 260 L0 260 Z"/>
+    </path>
+    <text x="600" y="118" text-anchor="middle" fill="#f6e2dd"
+      font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.5">Mahmut Efe Türkol</text>
+    <text x="600" y="162" text-anchor="middle" fill="#f3c9cf"
+      font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="3">BACKEND DEVELOPER&#160;&#160;·&#160;&#160;AI &amp; LLM INTEGRATION</text>
+  </g>
+</svg>

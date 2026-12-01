@@ -1,13 +1,15 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:3b0d14,45:8e1b2e,100:c43b4e&text=Mahmut%20Efe%20T%C3%BCrkol&fontColor=f6e2dd&fontSize=54&fontAlignY=38&desc=Backend%20Developer%20%7C%20AI%20%26%20LLM%20Integration&descAlignY=60&descSize=18&animation=fadeIn" alt="Mahmut Efe Türkol" />
+<img width="100%" src="./assets/header.svg" alt="Mahmut Efe Türkol — Backend Developer | AI & LLM Integration" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=8E1B2E&center=true&vCenter=true&width=820&lines=Scalable+Backends+%26+REST+APIs;AI+%26+LLM+Integration+%7C+RAG+Pipelines;NLP+Systems+%26+Fullstack+Web+Apps;Computer+Engineering+%40+Marmara+University" alt="Typing animation" />
 
-[![Website](https://img.shields.io/badge/mahmutefeturkol.com-8E1B2E?style=flat-square&logo=googlechrome&logoColor=f6e2dd)](https://mahmutefeturkol.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-efeturkol-3b0d14?style=flat-square&logo=linkedin&logoColor=f6e2dd)](https://linkedin.com/in/efeturkol)
-[![Email](https://img.shields.io/badge/Email-contact-3b0d14?style=flat-square&logo=maildotru&logoColor=f6e2dd)](mailto:mahmutefeturkol@hotmail.com)
-[![Open to Work](https://img.shields.io/badge/Open%20to-Internship%20%26%20Junior%20Roles-22c55e?style=flat-square)](mailto:mahmutefeturkol@hotmail.com)
+&nbsp;
+
+[![Website](https://img.shields.io/badge/Portfolio-8e1b2e?style=for-the-badge&logo=googlechrome&logoColor=f6e2dd&labelColor=3b0d14)](https://mahmutefeturkol.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8e1b2e?style=for-the-badge&logo=linkedin&logoColor=f6e2dd&labelColor=3b0d14)](https://linkedin.com/in/efeturkol)
+[![Email](https://img.shields.io/badge/Email-8e1b2e?style=for-the-badge&logo=gmail&logoColor=f6e2dd&labelColor=3b0d14)](mailto:mahmutefeturkol@hotmail.com)
+[![Open to Work](https://img.shields.io/badge/Open%20to%20Work-22c55e?style=for-the-badge&logo=handshake&logoColor=f6e2dd&labelColor=3b0d14)](mailto:mahmutefeturkol@hotmail.com)
 
 </div>
 
@@ -111,4 +113,3 @@ I build scalable backends and AI-powered tools — **RAG pipelines, LLM integrat
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:c43b4e,50:8e1b2e,100:3b0d14" alt="Footer" />
