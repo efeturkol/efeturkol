@@ -17,27 +17,29 @@
 <tr>
 <td width="54%" valign="top">
 
-Final-year **Computer Engineering** student at Marmara University, currently a **Software Engineer Intern at Finrix**.
-I build data analysis, sales forecasting and **RAG/LLM systems** in Python — end to end, from collecting and labeling data and fine-tuning models to serving them through REST APIs.
+4th-year **Computer Engineering** student at Marmara University. I work as a **Software Engineer Intern at Finrix** and build projects around **RAG-based systems and LLM integration**.
+I work end to end in Python — from collecting and labeling data and fine-tuning models to serving them through REST APIs.
+
+📍 Looking for **new-grad opportunities in backend and AI** in Istanbul.
 
 💼 Software Engineer Intern @ Finrix (Boğaziçi University Technopark)<br/>
 🤖 Software & AI Intern @ Microsoft Türkiye — AI Innovators Internship Program<br/>
 🎓 Marmara University · Computer Engineering (expected June 2027)<br/>
 👥 Former Co-Lead @ IEEE İnönü & Google Developer Student Clubs<br/>
-🌐 Freelance web design & development
+🌐 Websites for businesses and clinics as a side project
 
 </td>
 <td width="46%" valign="top">
 
 <pre lang="typescript"><code>const efe = {
   role: "Software Engineer",
-  focus: ["AI / LLM", "Data Systems"],
+  focus: ["RAG", "LLM Integration", "Backend"],
   languages: [
     "Python", "SQL",
     "TypeScript", "Java"
   ],
-  building: "RAG & LLM-powered apps",
-  openToWork: true,
+  location: "Istanbul",
+  lookingFor: "new-grad roles",
 };</code></pre>
 
 </td>
