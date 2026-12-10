@@ -58,11 +58,11 @@ I build data analysis, sales forecasting and **RAG/LLM systems** in Python — e
 
 ### 🚀 Projects
 
-**🛡️ Offline RAG Defense** — Graduation project (ongoing): a lightweight defense against malicious instructions embedded in documents (prompt injection) for offline RAG systems, along with a Turkish dataset to evaluate it. 2-person team.
+**🛡️ Prompt Injection Defense** — Graduation project (ongoing): a lightweight defense for offline RAG systems against malicious instructions hidden in documents (prompt injection), along with a Turkish dataset to measure it. 2-person team.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-8E1B2E?style=flat-square) ![LLM Security](https://img.shields.io/badge/LLM%20Security-8E1B2E?style=flat-square)
 
-**🏦 [BDDK RAG System](https://github.com/efeturkol/bddk-rag-assistant)** — Fully offline Q&A assistant over 16 Turkish banking regulation (BDDK) documents, built during Microsoft Türkiye's AI Innovators Internship Program. Phi-3.5 Mini on Foundry Local, PostgreSQL and a custom fine-tuned embedding model; every answer shows its source document and similarity score.
+**🏦 [BDDK RAG System](https://github.com/efeturkol/bddk-rag-assistant)** — A fully offline BDDK & KVKK regulatory assistant built during Microsoft Türkiye's AI Innovators Internship Program. It answers questions over 16 regulation documents and shows every answer with its source document and similarity score. Built on Phi-3.5 Mini (Foundry Local), PostgreSQL and an embedding model I fine-tuned for this project.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-8E1B2E?style=flat-square) ![LLM](https://img.shields.io/badge/LLM-8E1B2E?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
@@ -74,11 +74,11 @@ I build data analysis, sales forecasting and **RAG/LLM systems** in Python — e
 
 ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) ![React Native](https://img.shields.io/badge/React%20Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![AdMob](https://img.shields.io/badge/AdMob-EA4335?style=flat-square&logo=googleadmob&logoColor=white)
 
-**🗺️ [Gezio](https://gezio-delta.vercel.app)** — Personalized Türkiye travel planner with custom route planning and an interactive map.
+**🗺️ [Gezio](https://gezio-delta.vercel.app)** — Türkiye travel planner with personalized route planning and an interactive map.
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white) ![OSRM](https://img.shields.io/badge/OSRM-3b0d14?style=flat-square)
 
-**🧬 Pan-Cancer Classification** — Random Forest classifier on a pan-cancer RNA-Seq dataset (801 samples, 20,531 genes, 5 cancer types). SHAP-based explainability; ~99.4% accuracy.
+**🧬 Pan-Cancer Classification** — Random Forest classification on a public pan-cancer RNA-Seq dataset (801 samples, 20,531 genes, 5 cancer types). The focus is explainability: using SHAP to identify the genes that distinguish each cancer type and interpret the model's decisions.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Random Forest](https://img.shields.io/badge/Random%20Forest-2E7D32?style=flat-square) ![SHAP](https://img.shields.io/badge/SHAP-3b0d14?style=flat-square)
 
