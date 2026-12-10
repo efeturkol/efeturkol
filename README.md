@@ -17,12 +17,12 @@
 <tr>
 <td width="54%" valign="top">
 
-4th-year **Computer Engineering** student at Marmara University. I work as a **Software Engineer Intern at Finrix** and build projects around **RAG-based systems and LLM integration**.
+4th-year **Computer Engineering** student at Marmara University. I work as a **Software Intern at Finrix** and build projects around **RAG-based systems and LLM integration**.
 I work end to end in Python — from collecting and labeling data and fine-tuning models to serving them through REST APIs.
 
 📍 Looking for **new-grad opportunities in backend and AI** in Istanbul.
 
-💼 Software Engineer Intern @ Finrix (Boğaziçi University Technopark)<br/>
+💼 Software Intern @ Finrix (Boğaziçi University Technopark)<br/>
 🤖 Software & AI Intern @ Microsoft Türkiye — AI Innovators Internship Program<br/>
 🎓 Marmara University · Computer Engineering (expected June 2027)<br/>
 👥 Former Co-Lead @ IEEE İnönü & Google Developer Student Clubs<br/>
